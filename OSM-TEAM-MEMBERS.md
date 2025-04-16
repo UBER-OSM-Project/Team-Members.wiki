@@ -42,9 +42,3 @@
 * [Arjun HR](https://www.openstreetmap.org/user/Arjun%20Raj)
 * [Seena Monachan](https://www.openstreetmap.org/user/seena%20monachan)
 * [Samantam Narasimha Reddy](https://www.openstreetmap.org/user/Samantam%20Narasimha%20Reddy)
-
-
-
-
-
-
