@@ -8,10 +8,10 @@
 ## Quality Team
 * [Arjun HR](https://www.openstreetmap.org/user/Arjun%20Raj)
 * [Suresh G](https://www.openstreetmap.org/user/Sureshraj%20G)
-* [Sathish Kumar Ws](https://www.openstreetmap.org/user/satz125)
-* [RUDRESHA BR](https://www.openstreetmap.org/user/RudreshBR)
-* [DURGA PRASAD V](https://www.openstreetmap.org/user/Dprasad)
-* [GANGABHOOLAXMI](https://www.openstreetmap.org/user/Gangabhoolaxmi)
+* [Sathish Kumar](https://www.openstreetmap.org/user/satz125)
+* [Rudresh](https://www.openstreetmap.org/user/RudreshBR)
+* [Durga Prasad](https://www.openstreetmap.org/user/Dprasad)
+* [Gangabhoolaxmi](https://www.openstreetmap.org/user/Gangabhoolaxmi)
 
 
 
