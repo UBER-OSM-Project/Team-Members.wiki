@@ -1,2 +1,2 @@
 # TEAM LEADS
-* [Kavya R](https://www.openstreetmap.org/user/Kavya R)
+* [Kavya R](https://www.openstreetmap.org/user/KavyaR)
