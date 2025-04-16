@@ -12,7 +12,7 @@
 * [GANGABHOOLAXMI](https://www.openstreetmap.org/user/Gangabhoolaxmi)
 * [PRIYANKA KUMARI](https://www.openstreetmap.org/user/Priyanka_Kumari)
 * [Anusha Gangadi](https://www.openstreetmap.org/user/Gangadi%20Anusha)
-* [Pidugu Konda Re](https://www.openstreetmap.org/user/pidugu%20konda%20reddy)
+* [Pidugu Konda Reddy](https://www.openstreetmap.org/user/pidugu%20konda%20reddy)
 * [Ahila Johnsy](https://www.openstreetmap.org/user/Ahilajohnsy)
 * [SOWMYA R](https://www.openstreetmap.org/user/Sowmya%20Raghunath)
 * [Saraswathi Puttaswami](https://www.openstreetmap.org/user/saraswathi89)
