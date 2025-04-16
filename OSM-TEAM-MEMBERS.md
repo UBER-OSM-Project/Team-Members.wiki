@@ -6,8 +6,8 @@
 * [Kavya R](https://www.openstreetmap.org/user/KavyaR)
 # Data Team Members
 ## Quality Team
-* [Arjun HR](https://www.openstreetmap.org/user/ArjunRaj)
-* [Suresh G](https://www.openstreetmap.org/user/SureshrajG)
+* [Arjun HR](https://www.openstreetmap.org/user/Arjun%20Raj)
+* [Suresh G](https://www.openstreetmap.org/user/Sureshraj%20G)
 * [Sathish Kumar Ws](https://www.openstreetmap.org/user/satz125)
 * [RUDRESHA BR](https://www.openstreetmap.org/user/RudreshBR)
 * [DURGA PRASAD V](https://www.openstreetmap.org/user/Dprasad)
