@@ -14,7 +14,7 @@
 *[Anusha Gangadi](https://www.openstreetmap.org/user/Gangadi%20Anusha)
 *[Pidugu Konda Re](https://www.openstreetmap.org/user/pidugu%20konda%20reddy)
 *[Ahila Johnsy](https://www.openstreetmap.org/user/Ahilajohnsy)
-*[SOWMYA R](https://www.openstreetmap.org/user/Sowmya Raghunath)
+*[SOWMYA R](https://www.openstreetmap.org/user/Sowmya%20Raghunath)
 *[Saraswathi Puttaswami](https://www.openstreetmap.org/user/saraswathi89)
 *[MEGHANA PRIYA VIGNESHWARAN](https://www.openstreetmap.org/user/mpriya10)
 *[MINTUSHAVEEPPANACTU SHAJI](https://www.openstreetmap.org/user/Mintusha98)
