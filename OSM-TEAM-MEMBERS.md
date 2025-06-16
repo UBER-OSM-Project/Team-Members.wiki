@@ -54,7 +54,7 @@
 * [Debasmita Jana](https://www.openstreetmap.org/user/djana1)
 * [Anju M](https://www.openstreetmap.org/user/AnjuM)
 * [Malasani Venkata Ra](https://www.openstreetmap.org/user/M%20V%20Ramana)
-* [Aparna Manjery](https://www.openstreetmap.org/user/Aparna Manjery)
+* [Aparna Manjery](https://www.openstreetmap.org/user/Aparna%20Manjery)
 * [V Ranjitha Venkatesh](https://www.openstreetmap.org/user/Vranji)
 * [Pavithra S](https://www.openstreetmap.org/user/pavithrasivakumar)
 * [Bhavyashree S V](https://www.openstreetmap.org/user/sv%20bhavya )
