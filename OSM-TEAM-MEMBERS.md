@@ -67,3 +67,4 @@
 * [Srikrishna Pv](https://www.openstreetmap.org/user/Sri%20krishna%20PV)
 * [Surendra Ramire](https://www.openstreetmap.org/user/surendra%20ramireddy%201998)
 * [Bharanikadevi G](https://www.openstreetmap.org/user/Bharanikadevi)
+* [Prgyakumari](https://www.openstreetmap.org/user/PragyaKumari)
